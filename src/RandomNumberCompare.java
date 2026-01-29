@@ -1,6 +1,9 @@
+import java.util.Random;
+
 public class RandomNumberCompare {
-    @Override
-    public String toString() {
-        return "Test random";
+
+    public static int getCompare(){
+        Random randomNumber = new Random();
+        return randomNumber.nextInt(101) + 1;
     }
 }
